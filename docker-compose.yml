@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  ais-collision-detector:
+    build: .
+    container_name: pyspark-ais-detector
+    volumes:
+      - ./aisdk-2021-12:/app/data
+      - ./output:/app/output
+    environment:
+      - DATA_PATH=/app/data/*.csv
+      - OUTPUT_DIR=/app/output

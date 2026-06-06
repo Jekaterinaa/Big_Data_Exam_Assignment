@@ -1,0 +1,12 @@
+[project]
+name = "big-data-exam-assignment"
+version = "0.1.0"
+description = "Big Data Collision Detection Assignment"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "folium>=0.14.0",
+    "matplotlib>=3.9.4",
+    "pandas>=2.0.0",
+    "pyspark>=3.5.0",
+]

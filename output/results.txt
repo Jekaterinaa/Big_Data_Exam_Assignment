@@ -1,0 +1,11 @@
+TOP 1 AIS COLLISION CANDIDATE
+==============================
+
+--- Rank #1 ---
+Time  : 2021-12-13 02:27:29
+Dist  : 0.0403 NM
+Ship A: MMSI 219021240 (KARIN HOEJ)
+Ship B: MMSI 232018267 (MV SCOT CARRIER)
+Loc A : Lat 55.223067, Lon 14.24373
+Loc B : Lat 55.223097, Lon 14.244907
+
